@@ -68,6 +68,8 @@ extern "C"
 }
 #undef max
 #undef min
+#undef free 
+#undef malloc 
 
 #include <ardrone_autonomy/ardrone_driver.h>
 
